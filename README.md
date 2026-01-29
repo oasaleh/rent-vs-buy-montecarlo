@@ -1,9 +1,9 @@
-# Buy (cash) vs Rent + Invest (Halal ETF)
+# Buy (cash) vs Rent + Invest (ETF)
 
 This is a small **Monte Carlo** model to compare:
 
 - **Buy a home with cash** (no mortgage), paying taxes/insurance/HOA/maintenance
-- **Rent** and invest the cash in a **halal equity ETF** (e.g. HLAL, SPUS)
+- **Rent** and invest the cash in a **equity ETF** (e.g. HLAL, SPUS)
 
 It models:
 
@@ -73,7 +73,7 @@ Run `python3 housing_vs_rent/calc.py --help` to see defaults. Here’s what each
 - `--home-appreciation-annual` (fraction): expected home appreciation (geometric)
 - `--inflation-annual` (fraction): used only for converting Nominal -> Real results
 
-### Halal equity ETF assumptions (returns + risk)
+### Equity ETF assumptions (returns + risk)
 
 - `--etf-return-annual` (fraction): assumed long-run expected return (not a single-year performance)
 - `--etf-vol-annual` (fraction): annual volatility (bigger = wider distribution of outcomes)
@@ -254,4 +254,3 @@ python3 housing_vs_rent/calc.py --years 5 --monthly-budget-mode own
 - Property tax is applied monthly as `(home_value - homestead_exemption) * effective_rate`.
 - Maintenance is proportional to home value; real life is lumpy.
 - Selling is approximated with `--sell-cost-pct` only.
-# rent-vs-buy-montecarlo
